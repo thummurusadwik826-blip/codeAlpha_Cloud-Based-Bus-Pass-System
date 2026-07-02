@@ -1,0 +1,47 @@
+{
+  "name": "bus-pass-backend",
+  "version": "1.0.0",
+  "description": "Bus Pass System - Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --forceExit",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage --forceExit",
+    "migrate": "node src/scripts/migrate.js",
+    "seed": "node src/scripts/seed.js",
+    "db:reset": "node src/scripts/reset.js",
+    "lint": "eslint src/ --ext .js"
+  },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "cors": "2.8.5",
+    "crypto": "1.0.1",
+    "dotenv": "16.3.1",
+    "express": "4.18.2",
+    "express-rate-limit": "7.1.5",
+    "helmet": "7.1.0",
+    "joi": "17.11.0",
+    "jsonwebtoken": "9.0.2",
+    "opossum": "8.1.0",
+    "pg": "8.11.3",
+    "qrcode": "1.5.3",
+    "redis": "4.6.11",
+    "stripe": "14.14.0",
+    "uuid": "9.0.1",
+    "winston": "3.11.0",
+    "winston-daily-rotate-file": "4.7.1"
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "nodemon": "3.0.2",
+    "supertest": "6.3.3",
+    "eslint": "8.55.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"],
+    "collectCoverageFrom": ["src/**/*.js"]
+  }
+}
